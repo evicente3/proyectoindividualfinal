@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}CodeMaster - Lenguajes de Programación{% endblock %}</title>
+    
+    <!-- Font Awesome para íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Principal -->
+    <link rel="stylesheet" href="/static/css/base.css">
+    <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico">
+    
+    {% block extra_css %}{% endblock %}
+    
+    <style>
+        /* Estilos temporales para asegurar que el menú sea visible */
+        .main-nav {
+            display: flex !important;
+            visibility: visible !important;
+            opacity: 1 !important;
+            transform: none !important;
+        }
+        
+        .nav-list {
+            display: flex !important;
+            flex-direction: row !important;
+        }
+        
+        @media (max-width: 768px) {
+            .main-nav {
+                display: none !important;
+            }
+            
+            .main-nav.active {
+                display: flex !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header con Navegación Completa -->
+    <header class="main-header" id="mainHeader">
+        <div class="container header-container">
+            <!-- Logo -->
+            <div class="logo-container">
+                <a href="/" class="logo-link" aria-label="Ir a inicio">
+                    <div class="logo-icon">CM</div>
+                    <div class="logo-text">
+                        <h1 class="site-title">Code<span>Master</span></h1>
+                        <p class="site-tagline">Aprende a programar</p>
+                    </div>
+                </a>
+            </div>
+            
+            <!-- Botón Menú Móvil -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <!-- Navegación Principal - SIEMPRE VISIBLE -->
+            <nav class="main-nav" id="mainNav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="/" class="nav-link" id="nav-home">
+                            <i class="fas fa-home"></i>
+                            <span class="nav-text">Inicio</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/sobre-mi" class="nav-link" id="nav-about">
+                            <i class="fas fa-user"></i>
+                            <span class="nav-text">Sobre Mí</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/lenguajes" class="nav-link" id="nav-languages">
+                            <i class="fas fa-code"></i>
+                            <span class="nav-text">Lenguajes</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/contacto" class="nav-link" id="nav-contact">
+                            <i class="fas fa-envelope"></i>
+                            <span class="nav-text">Contacto</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/mensajes" class="nav-link nav-link-admin" id="nav-admin">
+                            <i class="fas fa-lock"></i>
+                            <span class="nav-text">Admin</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main id="main-content" class="main-content">
+        <div class="container">
+            {% block content %}{% endblock %}
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3 class="footer-title">
+                        <i class="fas fa-laptop-code"></i>
+                        CodeMaster
+                    </h3>
+                    <p class="footer-description">
+                        Plataforma educativa para aprender programación.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-title">
+                        <i class="fas fa-link"></i>
+                        Navegación
+                    </h3>
+                    <ul class="footer-links">
+                        <li><a href="/" class="footer-link"><i class="fas fa-chevron-right"></i> Inicio</a></li>
+                        <li><a href="/sobre-mi" class="footer-link"><i class="fas fa-chevron-right"></i> Sobre Mí</a></li>
+                        <li><a href="/lenguajes" class="footer-link"><i class="fas fa-chevron-right"></i> Lenguajes</a></li>
+                        <li><a href="/contacto" class="footer-link"><i class="fas fa-chevron-right"></i> Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-title">
+                        <i class="fas fa-graduation-cap"></i>
+                        Proyecto
+                    </h3>
+                    <address class="footer-contact">
+                        <p class="contact-item">
+                            <i class="fas fa-user"></i>
+                            Eder Vicente Medina
+                        </p>
+                        <p class="contact-item">
+                            <i class="fas fa-book"></i>
+                            Trabajo Final
+                        </p>
+                        <p class="contact-item">
+                            <i class="fas fa-calendar"></i>
+                            2025
+                        </p>
+                    </address>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">
+                    &copy; <span id="current-year">2025</span> CodeMaster - Desarrollo Web
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="/static/js/base.js"></script>
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

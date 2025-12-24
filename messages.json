@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Juan Pérez",
+    "email": "juan.perez@email.com",
+    "subject": "Consulta sobre Python",
+    "message": "¡Hola! Me encantó el proyecto. Estoy interesado en aprender Python para ciencia de datos. ¿Podrías recomendarme algunos recursos para empezar? Gracias.",
+    "date": "2024-01-15 14:30:00",
+    "read": false
+  },
+  {
+    "id": 2,
+    "name": "María García",
+    "email": "maria.garcia@email.com",
+    "subject": "JavaScript y React",
+    "message": "Excelente trabajo con la página. Quería preguntar si tienes planes de agregar contenido sobre frameworks de JavaScript como React o Vue.js. ¡Saludos!",
+    "date": "2024-01-14 10:15:00",
+    "read": true
+  },
+  {
+    "id": 3,
+    "name": "Carlos López",
+    "email": "carlos.lopez@email.com",
+    "subject": "Colaboración en el proyecto",
+    "message": "Soy desarrollador backend y me encantaría contribuir al proyecto. ¿Hay forma de colaborar con código o documentación?",
+    "date": "2024-01-13 16:45:00",
+    "read": false
+  },
+  {
+    "id": 4,
+    "name": "Ana Rodríguez",
+    "email": "ana.rodriguez@email.com",
+    "subject": "Curso de Java",
+    "message": "Buenas tardes, vi tu sección sobre Java y me pareció muy informativa. ¿Podrías recomendar algún curso específico para principiantes en desarrollo Android?",
+    "date": "2024-01-12 09:20:00",
+    "read": true
+  },
+  {
+    "id": 5,
+    "name": "Pedro Sánchez",
+    "email": "pedro.sanchez@email.com",
+    "subject": "Duda sobre C++",
+    "message": "Hola, tengo una pregunta sobre C++. Estoy considerando aprenderlo para desarrollo de videojuegos, ¿crees que es buena opción para un principiante?",
+    "date": "2024-01-11 18:30:00",
+    "read": false
+  },
+  {
+    "id": 6,
+    "name": "Laura Martínez",
+    "email": "laura.martinez@email.com",
+    "subject": "Feedback sobre el diseño",
+    "message": "Me encanta el diseño responsivo de la página. ¿Podrías compartir qué herramientas usaste para el diseño? Estoy aprendiendo desarrollo web y me sería de mucha ayuda.",
+    "date": "2024-01-10 11:45:00",
+    "read": true
+  },
+  {
+    "id": 7,
+    "name": "David Hernández",
+    "email": "david.hernandez@email.com",
+    "subject": "Pregunta sobre carreras",
+    "message": "Estoy por elegir carrera universitaria y me interesa la programación. Según tu experiencia, ¿qué lenguaje recomendarías aprender primero?",
+    "date": "2024-01-09 15:20:00",
+    "read": false
+  },
+  {
+    "id": 8,
+    "name": "Sofía Gómez",
+    "email": "sofia.gomez@email.com",
+    "subject": "Error en la página",
+    "message": "Encontré un pequeño error en la página de lenguajes. En la sección de Ruby, el enlace al sitio oficial no funciona correctamente. ¡Por lo demás, excelente trabajo!",
+    "date": "2024-01-08 13:10:00",
+    "read": true
+  },
+  {
+    "id": 9,
+    "name": "Miguel Torres",
+    "email": "miguel.torres@email.com",
+    "subject": "Proyecto final",
+    "message": "Vi que mencionas que este es tu proyecto final. ¿Qué tecnologías exactamente estás usando para el backend y cómo manejas la base de datos? Me interesa hacer algo similar.",
+    "date": "2024-01-07 17:55:00",
+    "read": false
+  },
+  {
+    "id": 10,
+    "name": "Elena Vargas",
+    "email": "elena.vargas@email.com",
+    "subject": "Agregar más lenguajes",
+    "message": "¿Tienes planes de agregar más lenguajes como Go, Rust o Kotlin? Sería genial tener una sección sobre lenguajes modernos. ¡Felicidades por el proyecto!",
+    "date": "2024-01-06 12:05:00",
+    "read": true
+  }
+]

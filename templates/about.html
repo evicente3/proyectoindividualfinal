@@ -1,0 +1,180 @@
+{% extends "base.html" %}
+
+{% block title %}Sobre Mí - CodeMaster{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="/static/css/about.css">
+{% endblock %}
+
+{% block content %}
+<!-- Page Header -->
+<header class="page-header">
+    <div class="page-header-content">
+        <h1 class="page-title">Sobre <span class="text-gradient">Mí</span></h1>
+        <p class="page-subtitle">Conoce al desarrollador detrás de este proyecto</p>
+        <div class="breadcrumb">
+            <a href="/" class="breadcrumb-link">Inicio</a> /
+            <span class="breadcrumb-current">Sobre Mí</span>
+        </div>
+    </div>
+</header>
+
+<!-- Profile -->
+<section class="profile-section">
+    <div class="profile-grid">
+        <div class="profile-image-container">
+            <div class="profile-image">
+                <div class="avatar-placeholder">
+                    <span class="avatar-icon">👨‍💻</span>
+                </div>
+                <div class="profile-badge">
+                    <span class="badge-text">Desarrollador</span>
+                </div>
+            </div>
+            <div class="profile-info">
+                <h2 class="profile-name">Eder Vicente Medina</h2>
+                <p class="profile-title">Estudiante de Desarrollo Web</p>
+                <div class="profile-location">
+                    <span class="location-icon"></span>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+</section>
+
+<!-- About Text -->
+<section class="about-text-section">
+    <div class="section-container">
+        <h2 class="section-title">Mi Historia</h2>
+        
+        <div class="about-content">
+            <p class="about-paragraph">
+                Soy <strong>Eder Vicente Medina</strong>, estudiante apasionado por el desarrollo web. 
+                Este proyecto, <em>CodeMaster</em>, es un trabajo donde integro todos los 
+                conocimientos adquiridos.
+            </p>
+            
+            <div class="quote-box">
+                <blockquote class="quote">
+                    "La programación no se trata solo de escribir código, se trata de resolver 
+                    problemas y crear soluciones."
+                </blockquote>
+            </div>
+            
+            <p class="about-paragraph">
+                Con <strong>CodeMaster</strong>, busco compartir mi aprendizaje sobre lenguajes de 
+                programación de manera accesible. Cada lenguaje tiene su propósito único.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Skills -->
+<section class="skills-section">
+    <div class="section-container">
+        <h2 class="section-title">Tecnologías</h2>
+        
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3 class="skill-category-title">🎨 Frontend</h3>
+                <ul class="skill-list">
+                    <li class="skill-item">
+                        <span class="skill-name">HTML5</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" data-level="95"></div>
+                        </div>
+                    </li>
+                    <li class="skill-item">
+                        <span class="skill-name">CSS3</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" data-level="90"></div>
+                        </div>
+                    </li>
+                    <li class="skill-item">
+                        <span class="skill-name">JavaScript</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" data-level="85"></div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="skill-category">
+                <h3 class="skill-category-title">⚙️ Backend</h3>
+                <ul class="skill-list">
+                    <li class="skill-item">
+                        <span class="skill-name">Python</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" data-level="88"></div>
+                        </div>
+                    </li>
+                    <li class="skill-item">
+                        <span class="skill-name">MySQL</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" data-level="85"></div>
+                        </div>
+                    </li>
+                    <li class="skill-item">
+                        <span class="skill-name">APIs</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" data-level="80"></div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Goals -->
+<section class="goals-section">
+    <div class="section-container">
+        <h2 class="section-title">Objetivos</h2>
+        
+        <div class="goals-grid">
+            <div class="goal-card">
+                <div class="goal-icon">🎯</div>
+                <h3 class="goal-title">Aprendizaje Integral</h3>
+                <p class="goal-description">
+                    Integrar frontend, backend y base de datos en un proyecto completo.
+                </p>
+            </div>
+            
+            <div class="goal-card">
+                <div class="goal-icon">📚</div>
+                <h3 class="goal-title">Documentación</h3>
+                <p class="goal-description">
+                    Crear documentación completa como referencia para otros estudiantes.
+                </p>
+            </div>
+            
+            <div class="goal-card">
+                <div class="goal-icon">🚀</div>
+                <h3 class="goal-title">Buenas Prácticas</h3>
+                <p class="goal-description">
+                    Implementar código limpio, responsivo y accesible.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact CTA -->
+<section class="contact-cta">
+    <div class="cta-container">
+        <h2 class="cta-title">¿Preguntas o sugerencias?</h2>
+        <p class="cta-description">
+            Me encantaría escuchar tus comentarios sobre este proyecto.
+        </p>
+        <div class="cta-actions">
+            <a href="/contacto" class="btn btn-primary">Contáctame</a>
+            <a href="/lenguajes" class="btn btn-secondary">Ver Lenguajes</a>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block extra_js %}
+<script src="/static/js/about.js"></script>
+{% endblock %}

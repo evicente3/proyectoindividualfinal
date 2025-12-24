@@ -1,0 +1,151 @@
+{% extends "base.html" %}
+
+{% block title %}Mensajes - CodeMaster{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="/static/css/messages.css">
+{% endblock %}
+
+{% block content %}
+<!-- Login Section (si no está autenticado) -->
+<div class="login-container" id="loginContainer">
+    <div class="login-box">
+        <h2>Acceso Administrativo</h2>
+        <p>Esta página está protegida. Introduce la contraseña para ver los mensajes.</p>
+        
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="password">Contraseña</label>
+                <input type="password" id="password" name="password" placeholder="Introduce la contraseña" required>
+                <div class="error-message" id="loginError"></div>
+            </div>
+            
+            <button type="submit" class="btn btn-primary">Acceder</button>
+        </form>
+        
+        <div class="login-note">
+            <p><strong>Nota:</strong> La contraseña es "admin123" (solo para demostración)</p>
+        </div>
+    </div>
+</div>
+
+<!-- Messages Section (si está autenticado) -->
+<div class="messages-container" id="messagesContainer" style="display: none;">
+    <!-- Header -->
+    <header class="messages-header">
+        <h1>Mensajes Recibidos</h1>
+        <p>Panel de administración de mensajes de contacto</p>
+        <button class="btn btn-secondary" id="logoutBtn">Cerrar Sesión</button>
+    </header>
+
+    <!-- Stats -->
+    <section class="messages-stats">
+        <div class="stat-card">
+            <div class="stat-number" id="totalMessages">0</div>
+            <div class="stat-label">Total Mensajes</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number" id="unreadMessages">0</div>
+            <div class="stat-label">No Leídos</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number" id="todayMessages">0</div>
+            <div class="stat-label">Hoy</div>
+        </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="messages-filters">
+        <div class="filter-group">
+            <label for="filterStatus">Filtrar por:</label>
+            <select id="filterStatus" class="filter-select">
+                <option value="all">Todos los mensajes</option>
+                <option value="unread">No leídos</option>
+                <option value="read">Leídos</option>
+            </select>
+        </div>
+        
+        <div class="filter-group">
+            <input type="text" id="searchMessages" class="search-input" placeholder="Buscar en mensajes...">
+        </div>
+        
+        <div class="filter-group">
+            <button class="btn btn-secondary" id="refreshBtn">🔄 Actualizar</button>
+            <button class="btn btn-danger" id="deleteAllBtn">🗑️ Eliminar Todos</button>
+        </div>
+    </section>
+
+    <!-- Messages List -->
+    <section class="messages-list">
+        <div class="table-container">
+            <table class="messages-table">
+                <thead>
+                    <tr>
+                        <th>
+                            <input type="checkbox" id="selectAll">
+                        </th>
+                        <th>Nombre</th>
+                        <th>Email</th>
+                        <th>Mensaje</th>
+                        <th>Fecha</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="messagesTableBody">
+                    <!-- Mensajes se cargarán aquí dinámicamente -->
+                    <tr class="empty-row">
+                        <td colspan="7">
+                            <div class="empty-state">
+                                <div class="empty-icon">📭</div>
+                                <h3>No hay mensajes</h3>
+                                <p>Los mensajes enviados desde el formulario aparecerán aquí.</p>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Message Detail Modal -->
+    <div class="modal" id="messageDetailModal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-header">
+                <h2 id="modalMessageSubject">Detalles del Mensaje</h2>
+                <div class="message-meta">
+                    <span class="message-from" id="modalMessageFrom"></span>
+                    <span class="message-date" id="modalMessageDate"></span>
+                </div>
+            </div>
+            <div class="modal-body">
+                <div class="message-content" id="modalMessageContent">
+                    <!-- Contenido del mensaje -->
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" id="markAsReadBtn">Marcar como Leído</button>
+                <button class="btn btn-secondary" id="replyBtn">📧 Responder</button>
+                <button class="btn btn-danger" id="deleteMessageBtn">Eliminar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confirmation Modal -->
+    <div class="modal" id="confirmModal">
+        <div class="modal-content confirm-modal">
+            <h2>¿Estás seguro?</h2>
+            <p id="confirmMessage">Esta acción no se puede deshacer.</p>
+            <div class="modal-buttons">
+                <button class="btn btn-danger" id="confirmBtn">Confirmar</button>
+                <button class="btn btn-secondary" id="cancelBtn">Cancelar</button>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script src="/static/js/messages.js"></script>
+{% endblock %}

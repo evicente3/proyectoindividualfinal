@@ -1,0 +1,250 @@
+{% extends "base.html" %}
+
+{% block title %}Inicio - CodeMaster{% endblock %}
+
+{% block extra_css %}
+<style>
+    /* Estilos específicos para index.html */
+    .hero {
+        text-align: center;
+        padding: var(--spacing-2xl) var(--spacing-md);
+        background: linear-gradient(135deg, 
+            rgba(37, 99, 235, 0.1) 0%, 
+            rgba(124, 58, 237, 0.1) 100%);
+        border-radius: var(--radius-lg);
+        margin: var(--spacing-lg) 0;
+    }
+    
+    .hero h1 {
+        font-size: clamp(1.75rem, 4vw, 2.5rem);
+        margin-bottom: var(--spacing-md);
+        color: var(--dark-color);
+    }
+    
+    .hero p {
+        font-size: clamp(1rem, 2vw, 1.125rem);
+        color: var(--gray-600);
+        max-width: 600px;
+        margin: 0 auto var(--spacing-xl);
+        line-height: 1.6;
+    }
+    
+    .hero-actions {
+        display: flex;
+        gap: var(--spacing-md);
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    /* Features */
+    .features {
+        margin: var(--spacing-2xl) 0;
+    }
+    
+    .features-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: var(--spacing-lg);
+        margin-top: var(--spacing-lg);
+    }
+    
+    .feature-card {
+        background: white;
+        padding: var(--spacing-xl);
+        border-radius: var(--radius-lg);
+        box-shadow: var(--shadow-md);
+        border: 1px solid var(--gray-200);
+        text-align: center;
+        transition: transform var(--transition-fast);
+    }
+    
+    .feature-card:hover {
+        transform: translateY(-4px);
+    }
+    
+    .feature-icon {
+        font-size: 2.5rem;
+        color: var(--primary-color);
+        margin-bottom: var(--spacing-md);
+    }
+    
+    .feature-card h3 {
+        font-size: 1.25rem;
+        margin-bottom: var(--spacing-sm);
+        color: var(--dark-color);
+    }
+    
+    .feature-card p {
+        color: var(--gray-600);
+        font-size: 0.95rem;
+        line-height: 1.5;
+    }
+    
+    /* Stats */
+    .stats {
+        background: var(--gray-100);
+        padding: var(--spacing-xl);
+        border-radius: var(--radius-lg);
+        margin: var(--spacing-xl) 0;
+    }
+    
+    .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: var(--spacing-lg);
+        text-align: center;
+    }
+    
+    .stat-item {
+        padding: var(--spacing-lg);
+    }
+    
+    .stat-number {
+        font-size: 2rem;
+        font-weight: bold;
+        color: var(--primary-color);
+        margin-bottom: var(--spacing-xs);
+    }
+    
+    .stat-label {
+        color: var(--gray-600);
+        font-size: 0.9rem;
+    }
+    
+    /* CTA */
+    .cta {
+        text-align: center;
+        padding: var(--spacing-xl);
+        background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+        color: white;
+        border-radius: var(--radius-lg);
+        margin-top: var(--spacing-xl);
+    }
+    
+    .cta h2 {
+        font-size: 1.75rem;
+        margin-bottom: var(--spacing-md);
+    }
+    
+    .cta p {
+        font-size: 1.1rem;
+        opacity: 0.9;
+        margin-bottom: var(--spacing-lg);
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    /* Responsive */
+    @media (max-width: 768px) {
+        .hero-actions {
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .hero-actions .btn {
+            width: 100%;
+            max-width: 250px;
+        }
+        
+        .features-grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .stats-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero">
+    <h1>Aprende sobre la programación con CodeMaster</h1>
+    <p>Descubre los lenguajes más populares, inspirate comienza tu carrera en desarrollo web.</p>
+    <div class="hero-actions">
+        <a href="/lenguajes" class="btn btn-primary">
+            <i class="fas fa-code"></i>
+            Ver Lenguajes
+        </a>
+        <a href="/sobre-mi" class="btn btn-secondary">
+            <i class="fas fa-user"></i>
+            Sobre el Proyecto
+        </a>
+    </div>
+</section>
+
+<!-- Features -->
+<section class="features">
+    <h2 style="text-align: center; margin-bottom: var(--spacing-lg);">¿Qué ofrece CodeMaster?</h2>
+    
+    <div class="features-grid">
+        <div class="feature-card">
+            <div class="feature-icon">
+                <i class="fas fa-laptop-code"></i>
+            </div>
+            <h3>Aprende de programación</h3>
+            <p>Domina los lenguajes más demandados en la industria tecnológica con ejemplos prácticos y proyectos reales.</p>
+        </div>
+        
+        
+        <div class="feature-card">
+            <div class="feature-icon">
+                <i class="fas fa-graduation-cap"></i>
+            </div>
+            <h3>Educativo</h3>
+            <p>Material diseñado para estudiantes que quieren aprender desarrollo web desde cero hasta nivel avanzado.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Stats -->
+
+
+<!-- CTA -->
+<section class="cta">
+    <h2>¿Listo para comenzar?</h2>
+    <p>Explora nuestra guía completa de lenguajes de programación y encuentra el perfecto para tus objetivos.</p>
+    <a href="/lenguajes" class="btn" style="background: white; color: var(--primary-color); padding: var(--spacing-md) var(--spacing-xl);">
+        <i class="fas fa-rocket"></i>
+        Explorar Ahora
+    </a>
+</section>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+    // Contador animado para estadísticas
+    document.addEventListener('DOMContentLoaded', function() {
+        const counters = document.querySelectorAll('.stat-number');
+        
+        counters.forEach(counter => {
+            const target = parseInt(counter.textContent.replace('+', ''));
+            let current = 0;
+            
+            const increment = target / 50;
+            
+            const updateCounter = () => {
+                current += increment;
+                if (current >= target) {
+                    counter.textContent = target + (counter.textContent.includes('+') ? '+' : '');
+                } else {
+                    counter.textContent = Math.floor(current);
+                    requestAnimationFrame(updateCounter);
+                }
+            };
+            
+            // Iniciar cuando sea visible
+            const observer = new IntersectionObserver((entries) => {
+                if (entries[0].isIntersecting) {
+                    updateCounter();
+                    observer.disconnect();
+                }
+            });
+            
+            observer.observe(counter);
+        });
+    });
+</script>
+{% endblock %}

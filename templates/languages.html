@@ -1,0 +1,383 @@
+{% extends "base.html" %}
+
+{% block title %}Lenguajes de Programación - CodeMaster{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="/static/css/languages.css">
+{% endblock %}
+
+{% block content %}
+<!-- Header -->
+<header class="page-header">
+    <h1>Lenguajes de <span class="highlight">Programación</span></h1>
+    <p>Explora los lenguajes más populares y sus aplicaciones</p>
+</header>
+
+<!-- Search and Filter -->
+<section class="filter-section">
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Buscar lenguaje..." class="search-input">
+        <button class="search-btn">🔍</button>
+    </div>
+    <div class="filter-tags">
+        <button class="filter-tag active" data-filter="all">Todos</button>
+        <button class="filter-tag" data-filter="web">Web</button>
+        <button class="filter-tag" data-filter="mobile">Móvil</button>
+        <button class="filter-tag" data-filter="data">Datos</button>
+        <button class="filter-tag" data-filter="enterprise">Empresarial</button>
+    </div>
+</section>
+
+<!-- Languages Grid -->
+<section class="languages-grid">
+    <!-- Python -->
+    <article class="language-card" data-categories="web,data" id="Python">
+        <div class="card-header">
+            <div class="language-logo python-logo">
+                <span class="logo-icon">🐍</span>
+            </div>
+            <h2 class="language-name">Python</h2>
+            <span class="language-year">1991</span>
+        </div>
+        <div class="card-body">
+            <p class="language-description">
+                Lenguaje versátil y fácil de aprender. Ideal para ciencia de datos, 
+                inteligencia artificial, desarrollo web y automatización.
+            </p>
+            <div class="language-tags">
+                <span class="tag">Interpretado</span>
+                <span class="tag">Multipropósito</span>
+                <span class="tag">Fácil</span>
+            </div>
+            <div class="language-info">
+                <div class="info-item">
+                    <span class="info-label">Uso Principal:</span>
+                    <span class="info-value">IA, Datos, Web</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Popularidad:</span>
+                    <span class="info-value">⭐ ⭐ ⭐ ⭐ ⭐</span>
+                </div>
+            </div>
+        </div>
+        <div class="card-footer">
+            <a href="https://www.python.org/" target="_blank" class="btn btn-outline">Sitio Oficial</a>
+            <button class="btn btn-primary btn-more-info">Ver Detalles</button>
+        </div>
+    </article>
+
+    <!-- JavaScript -->
+    <article class="language-card" data-categories="web" id="Javascript">
+        <div class="card-header">
+            <div class="language-logo js-logo">
+                <span class="logo-icon">⚡</span>
+            </div>
+            <h2 class="language-name">JavaScript</h2>
+            <span class="language-year">1995</span>
+        </div>
+        <div class="card-body">
+            <p class="language-description">
+                El lenguaje de la web. Esencial para desarrollo frontend, backend con Node.js 
+                y aplicaciones móviles con React Native.
+            </p>
+            <div class="language-tags">
+                <span class="tag">Web</span>
+                <span class="tag">Frontend</span>
+                <span class="tag">Dinámico</span>
+            </div>
+            <div class="language-info">
+                <div class="info-item">
+                    <span class="info-label">Uso Principal:</span>
+                    <span class="info-value">Desarrollo Web</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Popularidad:</span>
+                    <span class="info-value">⭐ ⭐ ⭐ ⭐ ⭐</span>
+                </div>
+            </div>
+        </div>
+        <div class="card-footer">
+            <a href="https://developer.mozilla.org/es/docs/Web/JavaScript" target="_blank" class="btn btn-outline">Documentación</a>
+            <button class="btn btn-primary btn-more-info">Ver Detalles</button>
+        </div>
+    </article>
+
+    <!-- Java -->
+    <article class="language-card" data-categories="mobile,enterprise" id="Java">
+        <div class="card-header">
+            <div class="language-logo java-logo">
+                <span class="logo-icon">☕</span>
+            </div>
+            <h2 class="language-name">Java</h2>
+            <span class="language-year">1995</span>
+        </div>
+        <div class="card-body">
+            <p class="language-description">
+                Lenguaje robusto y orientado a objetos. Ampliamente utilizado en aplicaciones 
+                empresariales, Android y sistemas de gran escala.
+            </p>
+            <div class="language-tags">
+                <span class="tag">Orientado a Objetos</span>
+                <span class="tag">Empresarial</span>
+                <span class="tag">Multiplataforma</span>
+            </div>
+            <div class="language-info">
+                <div class="info-item">
+                    <span class="info-label">Uso Principal:</span>
+                    <span class="info-value">Empresas, Android</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Popularidad:</span>
+                    <span class="info-value">⭐ ⭐ ⭐ ⭐</span>
+                </div>
+            </div>
+        </div>
+        <div class="card-footer">
+            <a href="https://www.java.com/" target="_blank" class="btn btn-outline">Sitio Oficial</a>
+            <button class="btn btn-primary btn-more-info">Ver Detalles</button>
+        </div>
+    </article>
+
+    <!-- C++ -->
+    <article class="language-card" data-categories="enterprise" id="C++">
+        <div class="card-header">
+            <div class="language-logo cpp-logo">
+                <span class="logo-icon">⚙️</span>
+            </div>
+            <h2 class="language-name">C++</h2>
+            <span class="language-year">1985</span>
+        </div>
+        <div class="card-body">
+            <p class="language-description">
+                Lenguaje de alto rendimiento. Utilizado en desarrollo de videojuegos, 
+                aplicaciones de escritorio, sistemas operativos y software embebido.
+            </p>
+            <div class="language-tags">
+                <span class="tag">Alto Rendimiento</span>
+                <span class="tag">Sistemas</span>
+                <span class="tag">Compilado</span>
+            </div>
+            <div class="language-info">
+                <div class="info-item">
+                    <span class="info-label">Uso Principal:</span>
+                    <span class="info-value">Sistemas, Juegos</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Popularidad:</span>
+                    <span class="info-value">⭐ ⭐ ⭐ ⭐</span>
+                </div>
+            </div>
+        </div>
+        <div class="card-footer">
+            <a href="https://isocpp.org/" target="_blank" class="btn btn-outline">Sitio Oficial</a>
+            <button class="btn btn-primary btn-more-info">Ver Detalles</button>
+        </div>
+    </article>
+
+    <!-- C# -->
+    <article class="language-card" data-categories="enterprise,web" id="C#">
+        <div class="card-header">
+            <div class="language-logo csharp-logo">
+                <span class="logo-icon">#️⃣</span>
+            </div>
+            <h2 class="language-name">C#</h2>
+            <span class="language-year">2000</span>
+        </div>
+        <div class="card-body">
+            <p class="language-description">
+                Desarrollado por Microsoft. Principalmente utilizado en desarrollo .NET, 
+                aplicaciones de escritorio y videojuegos con Unity.
+            </p>
+            <div class="language-tags">
+                <span class="tag">.NET</span>
+                <span class="tag">Windows</span>
+                <span class="tag">Unity</span>
+            </div>
+            <div class="language-info">
+                <div class="info-item">
+                    <span class="info-label">Uso Principal:</span>
+                    <span class="info-value">.NET, Unity</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Popularidad:</span>
+                    <span class="info-value">⭐ ⭐ ⭐ ⭐</span>
+                </div>
+            </div>
+        </div>
+        <div class="card-footer">
+            <a href="https://docs.microsoft.com/dotnet/csharp/" target="_blank" class="btn btn-outline">Documentación</a>
+            <button class="btn btn-primary btn-more-info">Ver Detalles</button>
+        </div>
+    </article>
+
+    <!-- Ruby -->
+    <article class="language-card" data-categories="web" id="Ruby">
+        <div class="card-header">
+            <div class="language-logo ruby-logo">
+                <span class="logo-icon">💎</span>
+            </div>
+            <h2 class="language-name">Ruby</h2>
+            <span class="language-year">1995</span>
+        </div>
+        <div class="card-body">
+            <p class="language-description">
+                Conocido por su simplicidad y productividad. Popular en desarrollo web 
+                con Ruby on Rails y scripting.
+            </p>
+            <div class="language-tags">
+                <span class="tag">Productivo</span>
+                <span class="tag">Rails</span>
+                <span class="tag">Elegante</span>
+            </div>
+            <div class="language-info">
+                <div class="info-item">
+                    <span class="info-label">Uso Principal:</span>
+                    <span class="info-value">Web, Scripting</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Popularidad:</span>
+                    <span class="info-value">⭐ ⭐ ⭐</span>
+                </div>
+            </div>
+        </div>
+        <div class="card-footer">
+            <a href="https://www.ruby-lang.org/" target="_blank" class="btn btn-outline">Sitio Oficial</a>
+            <button class="btn btn-primary btn-more-info">Ver Detalles</button>
+        </div>
+    </article>
+
+    <!-- PHP -->
+    <article class="language-card" data-categories="web" id="PHP">
+        <div class="card-header">
+            <div class="language-logo php-logo">
+                <span class="logo-icon">🐘</span>
+            </div>
+            <h2 class="language-name">PHP</h2>
+            <span class="language-year">1995</span>
+        </div>
+        <div class="card-body">
+            <p class="language-description">
+                Lenguaje del lado del servidor. Ampliamente utilizado en desarrollo web, 
+                especialmente con WordPress y otros CMS.
+            </p>
+            <div class="language-tags">
+                <span class="tag">Servidor</span>
+                <span class="tag">Web</span>
+                <span class="tag">WordPress</span>
+            </div>
+            <div class="language-info">
+                <div class="info-item">
+                    <span class="info-label">Uso Principal:</span>
+                    <span class="info-value">Web, CMS</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Popularidad:</span>
+                    <span class="info-value">⭐ ⭐ ⭐ ⭐</span>
+                </div>
+            </div>
+        </div>
+        <div class="card-footer">
+            <a href="https://www.php.net/" target="_blank" class="btn btn-outline">Sitio Oficial</a>
+            <button class="btn btn-primary btn-more-info">Ver Detalles</button>
+        </div>
+    </article>
+
+    <!-- Swift -->
+    <article class="language-card" data-categories="mobile" id="Swift">
+        <div class="card-header">
+            <div class="language-logo swift-logo">
+                <span class="logo-icon">🐦</span>
+            </div>
+            <h2 class="language-name">Swift</h2>
+            <span class="language-year">2014</span>
+        </div>
+        <div class="card-body">
+            <p class="language-description">
+                Lenguaje moderno de Apple para desarrollo iOS, macOS, watchOS y tvOS. 
+                Seguro, rápido y expresivo.
+            </p>
+            <div class="language-tags">
+                <span class="tag">Apple</span>
+                <span class="tag">iOS</span>
+                <span class="tag">Moderno</span>
+            </div>
+            <div class="language-info">
+                <div class="info-item">
+                    <span class="info-label">Uso Principal:</span>
+                    <span class="info-value">iOS, macOS</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Popularidad:</span>
+                    <span class="info-value">⭐ ⭐ ⭐ ⭐</span>
+                </div>
+            </div>
+        </div>
+        <div class="card-footer">
+            <a href="https://swift.org/" target="_blank" class="btn btn-outline">Sitio Oficial</a>
+            <button class="btn btn-primary btn-more-info">Ver Detalles</button>
+        </div>
+    </article>
+</section>
+
+<!-- Comparison Table -->
+<section class="comparison-section">
+    <h2>Comparación Rápida</h2>
+    <div class="table-container">
+        <table class="comparison-table">
+            <thead>
+                <tr>
+                    <th>Lenguaje</th>
+                    <th>Tipo</th>
+                    <th>Dificultad</th>
+                    <th>Uso Principal</th>
+                    <th>Salario Promedio</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Python</td>
+                    <td>Interpretado</td>
+                    <td>Fácil</td>
+                    <td>IA, Datos</td>
+                    <td>$110,000</td>
+                </tr>
+                <tr>
+                    <td>JavaScript</td>
+                    <td>Interpretado</td>
+                    <td>Media</td>
+                    <td>Web</td>
+                    <td>$105,000</td>
+                </tr>
+                <tr>
+                    <td>Java</td>
+                    <td>Compilado</td>
+                    <td>Media</td>
+                    <td>Empresas</td>
+                    <td>$115,000</td>
+                </tr>
+                <tr>
+                    <td>C++</td>
+                    <td>Compilado</td>
+                    <td>Difícil</td>
+                    <td>Sistemas</td>
+                    <td>$120,000</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<!-- Modal para detalles -->
+<div class="modal" id="languageModal">
+    <div class="modal-content">
+        <button class="modal-close">&times;</button>
+        <div class="modal-body" id="modalBody">
+            <!-- Contenido dinámico -->
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script src="/static/js/languages.js"></script>
+{% endblock %}
